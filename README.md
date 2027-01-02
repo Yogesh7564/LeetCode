@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Yogesh7564/LeetCode/tree/master/0053-maximum-subarray) |
+| [0066-plus-one](https://github.com/Yogesh7564/LeetCode/tree/master/0066-plus-one) |
 | [0152-maximum-product-subarray](https://github.com/Yogesh7564/LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0496-next-greater-element-i](https://github.com/Yogesh7564/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0724-find-pivot-index](https://github.com/Yogesh7564/LeetCode/tree/master/0724-find-pivot-index) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/Yogesh7564/LeetCode/tree/master/0066-plus-one) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Yogesh7564/LeetCode/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Yogesh7564/LeetCode/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3945-digit-frequency-score](https://github.com/Yogesh7564/LeetCode/tree/master/3945-digit-frequency-score) |
